@@ -7,6 +7,6 @@ services:
       APP_PORT: 8080
 
   web:
-    image: ghcr.io/lyqht/mini-qr:latest@sha256:bb309d034eacb692f11c18cdc7edc1d7e44a74bd75fd9447807beb8ae4a82edf
+    image: ghcr.io/lyqht/mini-qr:latest@sha256:6d1f7bbab6b97e1220755e037e547fe3cfe5f9bbc71c33d62801427dccd86dd0
     restart: on-failure
     stop_grace_period: 10s
