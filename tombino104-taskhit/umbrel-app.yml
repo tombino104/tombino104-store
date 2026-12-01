@@ -24,7 +24,7 @@ description: >-
 
 
   La password non lascia mai il dispositivo. Conserva la chiave di recupero che ti viene mostrata alla creazione dell'account: senza di essa e senza la password i dati privati non sono recuperabili.
-releaseNotes: "Novità 0.18.0: i rappresentanti possono programmare quando pubblicare un evento (contorno tratteggiato), e si possono creare eventi anche a server spento: partono da soli quando torna."
+releaseNotes: "Novità 0.18.1: su Android e sul computer con Chrome o Edge gli eventi creati senza collegamento partono anche se hai chiuso l’app. Su Apple e Firefox partono quando la riapri."
 
 developer: Lorenzo
 website: https://github.com/tombino104/taskhit
