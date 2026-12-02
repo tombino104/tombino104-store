@@ -10,7 +10,7 @@ services:
 
   # One-shot: the app runs as uid 10001 and needs to own its storage folder.
   storage-init:
-    image: hycanvas/hycanvas:0.3.27@sha256:48cecb9f46782694a168d83b3167e9a48bbb674b7d7d52cd6f5d23d029514da0
+    image: hycanvas/hycanvas:0.3.28@sha256:b218bad31385bc0fa884b68c0fb82c9df021a335b1f27eb1e70abd1a6d9c64f4
     user: "0"
     entrypoint: ["sh", "-c", "mkdir -p /app/.data/storage && chown -R 10001:0 /app/.data/storage"]
     restart: "no"
@@ -18,7 +18,7 @@ services:
       - ${APP_DATA_DIR}/data/storage:/app/.data/storage
 
   app:
-    image: hycanvas/hycanvas:0.3.27@sha256:48cecb9f46782694a168d83b3167e9a48bbb674b7d7d52cd6f5d23d029514da0
+    image: hycanvas/hycanvas:0.3.28@sha256:b218bad31385bc0fa884b68c0fb82c9df021a335b1f27eb1e70abd1a6d9c64f4
     restart: on-failure
     stop_grace_period: 20s
     depends_on:
