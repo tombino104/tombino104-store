@@ -24,7 +24,7 @@ description: >-
 
 
   La password non lascia mai il dispositivo. Conserva la chiave di recupero che ti viene mostrata alla creazione dell'account: senza di essa e senza la password i dati privati non sono recuperabili.
-releaseNotes: "Novità 0.22.7: l'orario si apre dall'icona in alto a destra e la tua foto profilo passa nella barra in basso. Il tema può cambiare tra chiaro e scuro negli orari che scegli tu. Calendario più largo su computer e scorrimento col trackpad corretto. Se ci sono più rappresentanti, un'espulsione va approvata dagli altri, e si può annullare. Le notifiche restano accese dopo gli aggiornamenti."
+releaseNotes: "Novità 0.22.11: nell'orario ogni ora può avere il suo orario (per esempio 8:00 - 9:05), modificabile solo dai rappresentanti. Orario più largo su computer. Nel calendario i blocchi degli eventi hanno colori più marcati e un'ombra, e i nomi non si spezzano a caso. Corretta la schermata vuota in Gestione classe."
 
 developer: Lorenzo
 website: https://github.com/tombino104/taskhit
