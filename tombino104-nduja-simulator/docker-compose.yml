@@ -9,7 +9,7 @@ services:
       PROXY_AUTH_ADD: "false"
 
   web:
-    image: ghcr.io/tombino104/nduja-simulator:latest@sha256:e12932b327ecd3d13d6de46009e7d7c259628514b287fcb975a0d4411bc7c38b
+    image: ghcr.io/tombino104/nduja-simulator:latest@sha256:52a6e8e10111f07d5d291dd424b7445f0e608194a2fd3ed7fa0eb99b2b64fe75
     restart: on-failure
     stop_grace_period: 10s
     environment:
