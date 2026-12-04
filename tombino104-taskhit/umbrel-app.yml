@@ -24,7 +24,7 @@ description: >-
 
 
   La password non lascia mai il dispositivo. Conserva la chiave di recupero che ti viene mostrata alla creazione dell'account: senza di essa e senza la password i dati privati non sono recuperabili.
-releaseNotes: "Novità 0.27.0: ognuno può creare sezioni sue (un corso, uno sport) con nome e colore per i propri eventi privati. Eventi ricorrenti: si scelgono i giorni della settimana e fino a quando, e il gruppo riceve una sola notifica. Il grafico della settimana è ora una curva, divisa per colore tra pubblici e privati, e il rappresentante sceglie quali tipi contano. Prima, 0.25: bordo colorato per gli annunci da vedere e frecce della tastiera nel calendario."
+releaseNotes: "Novità 0.28.0: interfaccia rivista. Su computer nel menù a sinistra ci sono Crea e Cerca, in settimana gli eventi alla stessa ora non diventano strisce, nel mese si può mettere in risalto una materia, le notifiche hanno una pagina loro, colori più leggibili. Dalla 0.27.1: limiti adatti al Wi-Fi della scuola, notifiche ritentate se il servizio non risponde, avviso a chi viene rinominato, accenti corretti nei messaggi."
 
 developer: Lorenzo
 website: https://github.com/tombino104/taskhit
