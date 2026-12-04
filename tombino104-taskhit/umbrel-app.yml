@@ -24,7 +24,7 @@ description: >-
 
 
   La password non lascia mai il dispositivo. Conserva la chiave di recupero che ti viene mostrata alla creazione dell'account: senza di essa e senza la password i dati privati non sono recuperabili.
-releaseNotes: "Novità 0.28.0: interfaccia rivista. Su computer nel menù a sinistra ci sono Crea e Cerca, in settimana gli eventi alla stessa ora non diventano strisce, nel mese si può mettere in risalto una materia, le notifiche hanno una pagina loro, colori più leggibili. Dalla 0.27.1: limiti adatti al Wi-Fi della scuola, notifiche ritentate se il servizio non risponde, avviso a chi viene rinominato, accenti corretti nei messaggi."
+releaseNotes: "Novità 0.28.2: nel grafico della settimana i pallini sono centrati sui giorni e i rientri tornano a contare. Dalla 0.28: interfaccia rivista (Crea e Cerca nel menù, calendario più ordinato, notifiche in una pagina loro); l'app scarica solo ciò che è cambiato e le serie di eventi non sovrascrivono il lavoro altrui. Dalla 0.27.1: limiti adatti al Wi-Fi della scuola, notifiche ritentate, avviso a chi viene rinominato, accenti corretti."
 
 developer: Lorenzo
 website: https://github.com/tombino104/taskhit
