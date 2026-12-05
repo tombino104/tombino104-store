@@ -16,7 +16,7 @@ Everything below was learned the hard way; follow it so a new app works first tr
 Rules that bite:
 
 - `tagline` and other one-line YAML values containing `: ` **must be quoted**, or the manifest is invalid (this already happened once).
-- Pick a unique host `port` (taken: 8000 vibravid, 8473 personal-os, 8474 homelab-savings, 8475 mini-qr, 8476 open-seo, 8477 hycanvas, 8478 chatwoot, 8479 colanode, 8480 taxhacker, 8481 upersite-crm, 3480 taskhit, 8482 nduja-simulator; next free: 8483).
+- Pick a unique host `port` (taken: 8000 vibravid, 8473 personal-os, 8474 homelab-savings, 8475 mini-qr, 8476 open-seo, 8477 hycanvas, 8478 chatwoot, 8479 colanode, 8480 taxhacker, 8481 upersite-crm, 3480 taskhit, 8482 nduja-simulator, 8483 sellbird; next free: 8484).
 - `app_proxy.environment`: `APP_HOST: <app-id>_<service>_1` (the container Umbrel creates) and `APP_PORT` (the port inside it).
   Add `PROXY_AUTH_ADD: "false"` when the app has its own accounts; leave the default when it has none (Umbrel's login then protects it).
 - Never publish ports with `ports:`; everything goes through `app_proxy`.
@@ -47,6 +47,8 @@ Locally: `bash .github/update-apps.sh` (needs `docker buildx` and an authenticat
 `tombino104-nduja-simulator` follows `latest` of `ghcr.io/tombino104/nduja-simulator`: the app repo's CI publishes it on every push to `main` (the session that built it could not create git tags or releases). It is a Node server with a WebSocket, so the Cloudflare route must point at the app port (8482) and `PROXY_AUTH_ADD` stays `"false"`.
 
 Apps maintained by hand (their own releases, with release notes): `tombino104-homelab-savings` (see the homelab-savings repo: tag `vX.Y.Z`, CI publishes the image, then bump version + digest here) and `tombino104-personal-os`.
+
+`tombino104-sellbird` is built from the fork `tombino104/sellbird` (see its `FORK.md`): its workflow merges upstream releases daily (04:30 UTC), tests, and publishes `ghcr.io/tombino104/sellbird-ollama`, **amd64 only**. The app folder is a copy of the fork's `umbrel/` (without `smoke-test.sh`): copy compose or manifest changes here by hand, keeping the pinned digest and version. Its dashboard only listens on loopback, so an nginx sidecar forwards to it, rewriting `Host` (this drops Sellbird's own Host check) and `Origin` only for same-origin requests, and refusing browser-pane sign-in. The `mcp` service serves Hermes Agent on port 8765 of the sellbird container, behind the agent token.
 
 ## Adding a new app: checklist
 
