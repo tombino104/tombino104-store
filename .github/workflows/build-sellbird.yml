@@ -45,6 +45,8 @@ jobs:
           path: upstream
       - if: steps.release.outputs.build == 'true'
         run: |
+          # Playwright's bundled Node needs libatomic1, which python:slim lacks.
+          sed -i 's/curl ca-certificates \\$/curl ca-certificates libatomic1 \\/' upstream/Dockerfile
           if ! docker build --progress=plain -t "$IMAGE:${{ steps.release.outputs.version }}" -t "$IMAGE:latest" upstream > build.log 2>&1; then
             cat build.log
             # Also as an annotation, readable without signing in.
