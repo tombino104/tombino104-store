@@ -1,0 +1,40 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: tombino104-openpost_web_1
+      APP_PORT: 8080
+      # Umbrel's login stays in front (default). Providers cannot send Umbrel cookies, so their
+      # callbacks, the Telegram and X webhooks and /media/* skip it; OpenPost checks OAuth state,
+      # webhook signatures and media access on those routes itself.
+      PROXY_AUTH_WHITELIST: >-
+        /media/*,
+        /api/v1/accounts/x/callback,
+        /api/v1/accounts/linkedin/callback,
+        /api/v1/accounts/threads/callback,
+        /api/v1/accounts/discord/callback,
+        /api/v1/accounts/facebook/callback,
+        /api/v1/accounts/googlebusiness/callback,
+        /api/v1/accounts/instagram/callback,
+        /api/v1/accounts/pinterest/callback,
+        /api/v1/accounts/tiktok/callback,
+        /api/v1/accounts/youtube/callback,
+        /api/v1/accounts/mastodon/callback,
+        /api/v1/webhooks/telegram,
+        /api/v1/webhooks/x/messaging
+
+  web:
+    image: ghcr.io/getopenpost/openpost:v9.2.1@sha256:e02b831f4dbba603eb9b154696ac3aaf7e83386e232d04515d69470490346e59
+    restart: on-failure
+    init: true
+    stop_grace_period: 30s
+    environment:
+      # Public address of the app. Callbacks and media links are built from it.
+      OPENPOST_APP_URL: http://${DEVICE_DOMAIN_NAME}:8484
+      # Encrypts the stored social credentials. Derived from this app's Umbrel secret: keep your
+      # own backup of the app data, because the data cannot be read without this key.
+      OPENPOST_ENCRYPTION_KEY: ${APP_SEED}
+    volumes:
+      # The image's entrypoint fixes ownership of /data and then runs OpenPost as UID 1000.
+      - ${APP_DATA_DIR}/data:/data

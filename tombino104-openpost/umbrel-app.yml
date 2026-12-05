@@ -1,0 +1,31 @@
+manifestVersion: 1
+id: tombino104-openpost
+category: social
+name: OpenPost
+version: "9.2.1"
+tagline: "Create, adapt, schedule and track social posts"
+icon: https://raw.githubusercontent.com/tombino104/tombino104-store/main/tombino104-openpost/icon.svg
+description: >-
+  OpenPost is an open-source alternative to Buffer, Canva and CapCut. Write a post,
+  adapt it for each network, design images and carousels, edit videos, and schedule
+  everything on a calendar or a queue. It also has a media library, an inbox and analytics.
+
+
+  Writing, editing and scheduling work without any social account. Connecting
+  accounts needs your own provider credentials and a public HTTPS address for the
+  OAuth callbacks, which this store entry does not set up for you.
+
+
+  Create your account in the app the first time you open it. The database and the
+  media stay on your Umbrel. AI features are optional and need your own provider key.
+developer: OpenPost
+website: https://openpo.st
+dependencies: []
+repo: https://github.com/getopenpost/openpost
+support: https://github.com/getopenpost/openpost/issues
+port: 8484
+gallery: []
+path: ""
+releaseNotes: ""
+submitter: tombino104
+submission: https://github.com/tombino104/tombino104-store
