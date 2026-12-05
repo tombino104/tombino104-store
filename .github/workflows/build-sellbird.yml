@@ -44,7 +44,14 @@ jobs:
           ref: ${{ steps.release.outputs.tag }}
           path: upstream
       - if: steps.release.outputs.build == 'true'
-        run: docker build -t "$IMAGE:${{ steps.release.outputs.version }}" -t "$IMAGE:latest" upstream
+        run: |
+          if ! docker build --progress=plain -t "$IMAGE:${{ steps.release.outputs.version }}" -t "$IMAGE:latest" upstream > build.log 2>&1; then
+            cat build.log
+            # Also as an annotation, readable without signing in.
+            tail -n 40 build.log | python3 -c 'import sys; t=sys.stdin.read()[-3500:]; print("::error title=docker build::" + t.replace("%", "%25").replace("\r", "").replace("\n", "%0A"))'
+            exit 1
+          fi
+          cat build.log
       # Starts the app as the store defines it and checks the forwarder, before publishing.
       - name: Smoke test
         if: steps.release.outputs.build == 'true'
