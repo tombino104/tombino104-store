@@ -8,7 +8,7 @@ services:
       PROXY_AUTH_ADD: "false"
 
   web:
-    image: ghcr.io/astraelabs/vibravid:latest@sha256:78a5b692e2afe7eb214b6de964edafa2367f2f54be7a31b1550bcba190e49700
+    image: ghcr.io/astraelabs/vibravid:latest@sha256:21793a66ef9af68cdd50a1e883ea0cb72d9fb59f83565a772e9a6b0bb988da4b
     restart: on-failure
     stop_grace_period: 10s
     environment:
