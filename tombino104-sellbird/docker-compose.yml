@@ -10,7 +10,7 @@ services:
   # One-shot: puts the shipped config, prompts and skills into the state folder.
   # A file is refreshed on upgrade only if you have not changed it.
   seed:
-    image: ghcr.io/tombino104/sellbird-ollama:latest@sha256:a6acf0f5795d50c3748e39ec5b9ee0edc8363c63747711571a754e73ebce2de4
+    image: ghcr.io/tombino104/sellbird-ollama:latest@sha256:d138869a562a0b9a948f7badf6f3fca3bd761d4e01c01fc1e7ff2a47c8bc9ba3
     user: "1000:1000"
     restart: "no"
     entrypoint:
@@ -31,7 +31,7 @@ services:
       - ${APP_DATA_DIR}/data/state:/state
 
   sellbird:
-    image: ghcr.io/tombino104/sellbird-ollama:latest@sha256:a6acf0f5795d50c3748e39ec5b9ee0edc8363c63747711571a754e73ebce2de4
+    image: ghcr.io/tombino104/sellbird-ollama:latest@sha256:d138869a562a0b9a948f7badf6f3fca3bd761d4e01c01fc1e7ff2a47c8bc9ba3
     user: "1000:1000"
     restart: on-failure
     init: true
@@ -48,6 +48,8 @@ services:
       # Other containers (Hermes) can reach this app: a browser-pane sign-in
       # would give them your rights, so those links are off.
       SELLBIRD_NO_PANES: "1"
+      # Shown in "Your agent" as the commands that connect Hermes Agent.
+      SELLBIRD_MCP_URL: http://tombino104-sellbird_sellbird_1:8765/mcp
     env_file:
       # OLLAMA_API_KEY=...  (https://ollama.com/settings/keys)
       - path: ${APP_DATA_DIR}/data/sellbird.env
@@ -64,7 +66,7 @@ services:
   # MCP over HTTP for Hermes Agent, on port 8765 of the sellbird container.
   # Every request needs the agent token (data/state/data/agent-token).
   mcp:
-    image: ghcr.io/tombino104/sellbird-ollama:latest@sha256:a6acf0f5795d50c3748e39ec5b9ee0edc8363c63747711571a754e73ebce2de4
+    image: ghcr.io/tombino104/sellbird-ollama:latest@sha256:d138869a562a0b9a948f7badf6f3fca3bd761d4e01c01fc1e7ff2a47c8bc9ba3
     user: "1000:1000"
     restart: on-failure
     init: true
