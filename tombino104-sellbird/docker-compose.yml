@@ -10,7 +10,7 @@ services:
   # One-shot: puts the shipped config, prompts and skills into the state folder.
   # A file is refreshed on upgrade only if you have not changed it.
   seed:
-    image: ghcr.io/tombino104/sellbird-ollama:latest@sha256:e542e4623a3759ece8289a5ea527d9cf6a8180f84fff3bc3079a3926f9b93ca3
+    image: ghcr.io/tombino104/sellbird-ollama:latest@sha256:d67459999d9f92cd4d78049129d7ecf913ec2a14665c5518fea747f686331182
     user: "1000:1000"
     restart: "no"
     entrypoint:
@@ -31,7 +31,7 @@ services:
       - ${APP_DATA_DIR}/data/state:/state
 
   sellbird:
-    image: ghcr.io/tombino104/sellbird-ollama:latest@sha256:e542e4623a3759ece8289a5ea527d9cf6a8180f84fff3bc3079a3926f9b93ca3
+    image: ghcr.io/tombino104/sellbird-ollama:latest@sha256:d67459999d9f92cd4d78049129d7ecf913ec2a14665c5518fea747f686331182
     user: "1000:1000"
     restart: on-failure
     init: true
@@ -64,7 +64,7 @@ services:
   # MCP over HTTP for Hermes Agent, on port 8765 of the sellbird container.
   # Every request needs the agent token (data/state/data/agent-token).
   mcp:
-    image: ghcr.io/tombino104/sellbird-ollama:latest@sha256:e542e4623a3759ece8289a5ea527d9cf6a8180f84fff3bc3079a3926f9b93ca3
+    image: ghcr.io/tombino104/sellbird-ollama:latest@sha256:d67459999d9f92cd4d78049129d7ecf913ec2a14665c5518fea747f686331182
     user: "1000:1000"
     restart: on-failure
     init: true

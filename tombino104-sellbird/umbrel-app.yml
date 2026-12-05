@@ -2,7 +2,7 @@ manifestVersion: 1
 id: tombino104-sellbird
 category: automation
 name: Sellbird (Ollama)
-version: "2026.12.5"
+version: "2026.12.5.1"
 tagline: "Cold outreach that thinks with Ollama and talks to Hermes Agent"
 icon: https://raw.githubusercontent.com/tombino104/tombino104-store/main/tombino104-sellbird/icon.svg
 description: >-
@@ -37,6 +37,6 @@ support: https://github.com/tombino104/sellbird
 port: 8483
 gallery: []
 path: ""
-releaseNotes: ""
+releaseNotes: "Fixes the dashboard showing Offline behind the Umbrel login"
 submitter: tombino104
 submission: https://github.com/tombino104/tombino104-store
