@@ -16,7 +16,7 @@ Everything below was learned the hard way; follow it so a new app works first tr
 Rules that bite:
 
 - `tagline` and other one-line YAML values containing `: ` **must be quoted**, or the manifest is invalid (this already happened once).
-- Pick a unique host `port` (taken: 8000 vibravid, 8473 personal-os, 8474 homelab-savings, 8475 mini-qr, 8476 open-seo, 8477 hycanvas, 8478 chatwoot, 8479 colanode, 8480 taxhacker, 8481 upersite-crm, 3480 taskhit, 8482 nduja-simulator; next free: 8483).
+- Pick a unique host `port` (taken: 8000 vibravid, 8473 personal-os, 8474 homelab-savings, 8475 mini-qr, 8476 open-seo, 8477 hycanvas, 8478 chatwoot, 8479 colanode, 8480 taxhacker, 8481 upersite-crm, 3480 taskhit, 8482 nduja-simulator, 8483 sellbird; next free: 8484).
 - `app_proxy.environment`: `APP_HOST: <app-id>_<service>_1` (the container Umbrel creates) and `APP_PORT` (the port inside it).
   Add `PROXY_AUTH_ADD: "false"` when the app has its own accounts; leave the default when it has none (Umbrel's login then protects it).
 - Never publish ports with `ports:`; everything goes through `app_proxy`.
@@ -47,6 +47,8 @@ Locally: `bash .github/update-apps.sh` (needs `docker buildx` and an authenticat
 `tombino104-nduja-simulator` follows `latest` of `ghcr.io/tombino104/nduja-simulator`: the app repo's CI publishes it on every push to `main` (the session that built it could not create git tags or releases). It is a Node server with a WebSocket, so the Cloudflare route must point at the app port (8482) and `PROXY_AUTH_ADD` stays `"false"`.
 
 Apps maintained by hand (their own releases, with release notes): `tombino104-homelab-savings` (see the homelab-savings repo: tag `vX.Y.Z`, CI publishes the image, then bump version + digest here) and `tombino104-personal-os`.
+
+`tombino104-sellbird` has no upstream image: `.github/workflows/build-sellbird.yml` builds the newest release of ethanplusai/sellbird daily (04:30 UTC), starts it and tests it, then publishes `ghcr.io/tombino104/sellbird`; the daily update then pins it. It is **amd64 only**. The build adds `libatomic1` to upstream's Dockerfile. Its dashboard only listens on loopback, so an nginx sidecar sharing its network forwards to it, rewriting `Host` (this drops Sellbird's own Host check) and rewriting `Origin` only for same-origin requests; Umbrel's login and Sellbird's token stay in front. The `seed` service copies the default config, prompts and skills into `data/state` and leaves files you edited alone.
 
 ## Adding a new app: checklist
 

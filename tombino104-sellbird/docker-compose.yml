@@ -10,7 +10,7 @@ services:
   # One-shot: puts the shipped config, prompts and skills into the state folder.
   # A file is refreshed on upgrade only if you have not changed it.
   seed:
-    image: ghcr.io/tombino104/sellbird:latest
+    image: ghcr.io/tombino104/sellbird:0.5.0@sha256:0370e1028ea7f57430c6ac5a7e7bd133bb2af7bd49bc2e5672712cdb0731f985
     user: "1000:1000"
     restart: "no"
     entrypoint:
@@ -31,7 +31,7 @@ services:
       - ${APP_DATA_DIR}/data/state:/state
 
   sellbird:
-    image: ghcr.io/tombino104/sellbird:latest
+    image: ghcr.io/tombino104/sellbird:0.5.0@sha256:0370e1028ea7f57430c6ac5a7e7bd133bb2af7bd49bc2e5672712cdb0731f985
     user: "1000:1000"
     restart: on-failure
     init: true

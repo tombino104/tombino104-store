@@ -59,7 +59,6 @@ jobs:
         if: steps.release.outputs.build == 'true'
         run: |
           app=tombino104-sellbird
-          [ -d "$app" ] || app=.github/sellbird-draft
           export APP_DATA_DIR="$RUNNER_TEMP/app"
           cp -r "$app" "$APP_DATA_DIR"
           sudo chown -R 1000:1000 "$APP_DATA_DIR/data"
