@@ -47,7 +47,7 @@ jobs:
         run: |
           # Playwright's bundled Node needs libatomic1, which python:slim lacks.
           sed -i 's/curl ca-certificates \\$/curl ca-certificates libatomic1 \\/' upstream/Dockerfile
-          if ! docker build --progress=plain -t "$IMAGE:${{ steps.release.outputs.version }}" -t "$IMAGE:latest" upstream > build.log 2>&1; then
+          if ! docker build --progress=plain --label "org.opencontainers.image.source=https://github.com/$GITHUB_REPOSITORY" -t "$IMAGE:${{ steps.release.outputs.version }}" -t "$IMAGE:latest" upstream > build.log 2>&1; then
             cat build.log
             # Also as an annotation, readable without signing in.
             tail -n 40 build.log | python3 -c 'import sys; t=sys.stdin.read()[-3500:]; print("::error title=docker build::" + t.replace("%", "%25").replace("\r", "").replace("\n", "%0A"))'
@@ -85,5 +85,11 @@ jobs:
           dc exec -T -w /state sellbird python -m sellbird --help >/dev/null
       - if: steps.release.outputs.build == 'true'
         run: |
-          docker push "$IMAGE:${{ steps.release.outputs.version }}"
-          docker push "$IMAGE:latest"
+          for t in "${{ steps.release.outputs.version }}" latest; do
+            if ! docker push "$IMAGE:$t" > push.log 2>&1; then
+              cat push.log
+              tail -n 5 push.log | python3 -c 'import sys; print("::error title=docker push::" + sys.stdin.read().replace("%", "%25").replace("\n", "%0A"))'
+              exit 1
+            fi
+            cat push.log
+          done
