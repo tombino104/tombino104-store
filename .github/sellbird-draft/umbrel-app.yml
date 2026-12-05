@@ -1,0 +1,36 @@
+manifestVersion: 1
+id: tombino104-sellbird
+category: automation
+name: Sellbird
+version: "0.5.0"
+tagline: "Open-source cold outreach that runs on your Claude plan"
+icon: https://raw.githubusercontent.com/tombino104/tombino104-store/main/tombino104-sellbird/icon.svg
+description: >-
+  Sellbird finds companies that need what you sell, finds who decides, checks the
+  email address, drafts a personal cold email and handles replies. By default
+  nothing is sent until you approve it.
+
+
+  First start: sign in to Umbrel, open the app logs and copy the part after
+  "#token=" from the unlock link, then open http://umbrel.local:8483/#token=YOUR_TOKEN.
+
+
+  It needs a Claude Pro or Max plan. Run "claude setup-token" on your computer and
+  save the line CLAUDE_CODE_OAUTH_TOKEN=your-token in the file data/sellbird.env
+  inside this app's folder, then restart the app.
+
+
+  On Umbrel: use an SMTP mailbox (Gmail and Microsoft 365 sign-in expect the app to
+  run on your own computer), copy buttons may not work over plain http, and
+  connecting a desktop agent to this install is not supported.
+developer: ethanplusai
+website: https://sellbird.ai
+dependencies: []
+repo: https://github.com/ethanplusai/sellbird
+support: https://github.com/ethanplusai/sellbird/issues
+port: 8483
+gallery: []
+path: ""
+releaseNotes: ""
+submitter: tombino104
+submission: https://github.com/tombino104/tombino104-store
