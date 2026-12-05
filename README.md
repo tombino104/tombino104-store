@@ -15,7 +15,6 @@ A community app store for umbrelOS.
 | TaxHacker | Self-hosted AI accounting for receipts and invoices |
 | Upersite CRM | Clients, quotes, payments, tasks and automations |
 | TaskHit | Shared school calendar |
-| Sellbird | Open-source cold outreach that runs on your Claude plan (x86 only) |
 
 To use it, open the umbrelOS App Store, choose the menu at the top right, **Community App Stores**, and add `https://github.com/tombino104/tombino104-store`.
 
