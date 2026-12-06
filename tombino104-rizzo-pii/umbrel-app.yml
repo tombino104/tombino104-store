@@ -1,0 +1,27 @@
+manifestVersion: 1
+id: tombino104-rizzo-pii
+category: productivity
+name: Rizzo PII
+version: "2.2.0"
+tagline: "Local, reversible PII anonymization for Italian legal text"
+icon: https://raw.githubusercontent.com/tombino104/tombino104-store/main/tombino104-rizzo-pii/icon.svg
+description: >-
+  Rizzo PII finds personal data in documents (names, codice fiscale, partita IVA,
+  cadastral data and 22 categories in total) and replaces it with placeholders.
+  Replacements are kept in a local dictionary, so you can restore the original text
+  after working with a frontier model.
+
+
+  The model runs on this Umbrel, on the CPU, and needs no API key. Documents are not
+  sent anywhere: the app makes no calls to the internet while it runs.
+developer: Rizzo AI Academy
+website: https://github.com/Rizzo-AI-Academy/rizzo-pii
+dependencies: []
+repo: https://github.com/Rizzo-AI-Academy/rizzo-pii
+support: https://github.com/Rizzo-AI-Academy/rizzo-pii/issues
+port: 8485
+gallery: []
+path: ""
+releaseNotes: ""
+submitter: tombino104
+submission: https://github.com/tombino104/tombino104-store

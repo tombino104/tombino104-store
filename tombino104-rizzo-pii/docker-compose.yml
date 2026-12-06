@@ -1,0 +1,25 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: tombino104-rizzo-pii_web_1
+      APP_PORT: 5005
+
+  web:
+    # Immagine costruita da github.com/Rizzo-AI-Academy/rizzo-pii (tag v2.2.0) dal workflow
+    # .github/workflows/build-rizzo-pii.yml, che scrive qui il digest. Non modificare a mano.
+    image: ghcr.io/tombino104/rizzo-pii:2.2.0
+    restart: on-failure
+    stop_grace_period: 30s
+    environment:
+      PII_HOST: 0.0.0.0
+      PII_PORT: 5005
+      HF_HUB_OFFLINE: "1"
+      TRANSFORMERS_OFFLINE: "1"
+      OMP_NUM_THREADS: "4"
+    volumes:
+      # Preferenze dell'interfaccia (~/.local/share/rizzo-pii).
+      - ${APP_DATA_DIR}/data/home:/home/app
+    security_opt:
+      - no-new-privileges:true

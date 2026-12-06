@@ -17,6 +17,7 @@ A community app store for umbrelOS.
 | TaskHit | Shared school calendar |
 | Sellbird (Ollama) | Cold outreach that thinks with Ollama Cloud and talks to Hermes Agent (x86 only). [Guide, in Italian](https://github.com/tombino104/sellbird/blob/main/umbrel/GUIDA.md) |
 | OpenPost | Create, adapt, schedule and track social posts |
+| Rizzo PII | Local, reversible PII anonymization for Italian legal text |
 
 To use it, open the umbrelOS App Store, choose the menu at the top right, **Community App Stores**, and add `https://github.com/tombino104/tombino104-store`.
 
