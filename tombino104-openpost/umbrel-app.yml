@@ -2,7 +2,7 @@ manifestVersion: 1
 id: tombino104-openpost
 category: social
 name: OpenPost
-version: "9.2.1"
+version: "9.3.1"
 tagline: "Create, adapt, schedule and track social posts"
 icon: https://raw.githubusercontent.com/tombino104/tombino104-store/main/tombino104-openpost/icon.svg
 description: >-
