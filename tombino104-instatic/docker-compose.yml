@@ -1,0 +1,37 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: tombino104-instatic_app_1
+      APP_PORT: 3001
+
+  # Runs once as root to create the data folders and hand them to the app user (1000).
+  init:
+    image: ghcr.io/corebunch/instatic:0.0.24@sha256:14098771addc74635532e5a77a4e038ab4d5448ebf72c8dbbef8f03c12e6c3a6
+    user: "0"
+    restart: "no"
+    entrypoint: ["sh", "-c", "mkdir -p /app/storage/data /app/storage/uploads && chown -R 1000:1000 /app/storage"]
+    volumes:
+      - ${APP_DATA_DIR}/data:/app/storage
+
+  app:
+    image: ghcr.io/corebunch/instatic:0.0.24@sha256:14098771addc74635532e5a77a4e038ab4d5448ebf72c8dbbef8f03c12e6c3a6
+    user: "1000:1000"
+    restart: on-failure
+    depends_on:
+      init:
+        condition: service_completed_successfully
+    environment:
+      PORT: "3001"
+      STATIC_DIR: /app/dist
+      DATABASE_URL: sqlite:/app/storage/data/cms.db
+      UPLOADS_DIR: /app/storage/uploads
+      RUNTIME_CACHE_DIR: /app/storage/runtime-cache
+      # Stable per-app secret. Instatic wants a 32-byte key in base64, so the first 32 characters
+      # of the Umbrel secret are encoded in the start command below. The key never sits in a file.
+      INSTATIC_SEED: ${APP_SEED}
+    command: ["sh", "-c", "export INSTATIC_SECRET_KEY=$$(printf '%s' \"$$INSTATIC_SEED\" | head -c 32 | base64) && exec bun run server/index.ts"]
+    volumes:
+      # The database, uploads and runtime cache. Back this folder up.
+      - ${APP_DATA_DIR}/data:/app/storage

@@ -1,0 +1,30 @@
+manifestVersion: 1
+id: tombino104-instatic
+category: productivity
+name: Instatic
+version: "0.0.24"
+tagline: "Build and publish websites on a visual canvas"
+icon: https://raw.githubusercontent.com/tombino104/tombino104-store/main/tombino104-instatic/icon.svg
+description: >-
+  Instatic is a self-hosted CMS with a visual editor. Build pages by dragging modules onto a
+  canvas, reuse components across the site, manage posts and your own data tables, upload
+  media, and publish. Forms, plugins and an AI helper that edits the page are included.
+
+
+  The first time you open it, create the admin account. The database and uploads stay in this
+  app's folder on your Umbrel. Umbrel's login sits in front of the app, so anyone visiting the
+  published site needs your Umbrel login too, until you change that yourself.
+
+
+  Only x86 (Intel and AMD) is supported. The image is not built for Raspberry Pi.
+developer: CoreBunch
+website: https://github.com/CoreBunch/Instatic
+dependencies: []
+repo: https://github.com/CoreBunch/Instatic
+support: https://github.com/CoreBunch/Instatic/issues
+port: 8486
+gallery: []
+path: ""
+releaseNotes: "Instatic 0.0.24 from the upstream image, tracked by release."
+submitter: tombino104
+submission: https://github.com/tombino104/tombino104-store
