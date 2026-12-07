@@ -2,7 +2,7 @@ manifestVersion: 1
 id: tombino104-opengym
 category: productivity
 name: openGym
-version: "2026.12.7"
+version: "2026.12.7.1"
 tagline: "The gym tracker you host yourself"
 icon: https://raw.githubusercontent.com/tombino104/tombino104-store/main/tombino104-opengym/icon.svg
 description: >-
