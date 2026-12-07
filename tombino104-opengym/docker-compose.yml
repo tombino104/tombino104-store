@@ -1,0 +1,33 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: tombino104-opengym_web_1
+      APP_PORT: 80
+
+  # The web container serves the app and forwards /api to the api container. It is the only
+  # service Umbrel's proxy reaches, so the api publishes nothing.
+  web:
+    image: ghcr.io/duartesantos8/opengym-web:latest@sha256:0090133859add25df7e53d707176071d10654bac4611ab57924430b76f6b0d53
+    restart: on-failure
+    depends_on:
+      - api
+
+  api:
+    image: ghcr.io/duartesantos8/opengym-api:latest@sha256:1913df42d97a3187a02281359b4b8b4835c844ea0f6665cb17cca07e74ec7f00
+    restart: on-failure
+    environment:
+      PORT: 3000
+      DATA_DIR: /data
+      # Passkeys only work over https or on localhost, and an Umbrel LAN address is plain http,
+      # so sign-in uses a name and a password instead. The first profile made here is the admin.
+      PASSWORD_LOGIN: "1"
+      FIRST_USER_ADMIN: "1"
+      # Passkey settings. They only matter if you put this app behind an https domain later.
+      RP_ID: ${DEVICE_DOMAIN_NAME}
+      ORIGIN: http://${DEVICE_DOMAIN_NAME}:8485
+      RP_NAME: openGym
+    volumes:
+      # Users, workouts and the session secret. Back this folder up.
+      - ${APP_DATA_DIR}/data:/data

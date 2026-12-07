@@ -17,3 +17,5 @@ tombino104-taskhit|ghcr.io/tombino104/taskhit|tag-nov:tombino104/TaskHit
 tombino104-nduja-simulator|ghcr.io/tombino104/nduja-simulator|latest
 tombino104-sellbird|ghcr.io/tombino104/sellbird-ollama|latest
 tombino104-openpost|ghcr.io/getopenpost/openpost|gh:getopenpost/openpost
+tombino104-opengym|ghcr.io/duartesantos8/opengym-api|latest
+tombino104-opengym|ghcr.io/duartesantos8/opengym-web|latest

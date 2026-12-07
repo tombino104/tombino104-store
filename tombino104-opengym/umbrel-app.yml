@@ -1,0 +1,32 @@
+manifestVersion: 1
+id: tombino104-opengym
+category: productivity
+name: openGym
+version: "2026.12.7"
+tagline: "The gym tracker you host yourself"
+icon: https://raw.githubusercontent.com/tombino104/tombino104-store/main/tombino104-opengym/icon.svg
+description: >-
+  openGym is a gym and workout tracker. Plan routines for each weekday, log sets, rest
+  times and cardio, follow progress charts, and use a library of over 5,600 exercises with
+  animated demos. It works offline in the browser and keeps every profile's data in its own folder.
+
+
+  Sign-in uses a name and a password. Passkeys need an https address, and a plain Umbrel
+  address on your network does not have one. The first profile you create becomes the admin.
+  Umbrel's login sits in front of the app, so only people with your Umbrel password can
+  reach it.
+
+
+  Phone apps are not set up by this entry: Umbrel's login stands in front of the API, and
+  pairing a phone needs its own route to the server.
+developer: DuarteSantos8
+website: https://opengym.ch
+dependencies: []
+repo: https://github.com/DuarteSantos8/openGym
+support: https://github.com/DuarteSantos8/openGym/issues
+port: 8485
+gallery: []
+path: ""
+releaseNotes: "First store entry, from the upstream images (tracked as latest)."
+submitter: tombino104
+submission: https://github.com/tombino104/tombino104-store
