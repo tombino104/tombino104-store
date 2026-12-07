@@ -1,0 +1,31 @@
+manifestVersion: 1
+id: tombino104-opennutrition
+category: productivity
+name: openNutrition
+version: "0.3.1"
+tagline: "Food, supplements and body weight, without ads or tracking"
+icon: https://raw.githubusercontent.com/tombino104/tombino104-store/main/tombino104-opennutrition/icon.svg
+description: >-
+  openNutrition is a food and nutrition diary. Log meals with a barcode scanner, a search over
+  USDA and Swiss food data, or a photo. Track calories, macros, vitamins and minerals, plus
+  supplements with their schedules and weight. Every number shows how it was worked out.
+
+
+  Your diary stays on this Umbrel. It is not sent anywhere you did not ask for. The first
+  account you create becomes the admin. Umbrel's login sits in front of the app, so only
+  people with your Umbrel password can reach it.
+
+
+  The barcode camera needs https, so it does not work on this plain network address. Packaged
+  products are looked up live on Open Food Facts. The phone app is not set up by this entry.
+developer: DuarteSantos8
+website: https://opennutrition.ch
+dependencies: []
+repo: https://github.com/DuarteSantos8/openNutrition
+support: https://github.com/DuarteSantos8/openNutrition/issues
+port: 8487
+gallery: []
+path: ""
+releaseNotes: "openNutrition 0.3.1 from the upstream images, with the bundled seed data loaded on start."
+submitter: tombino104
+submission: https://github.com/tombino104/tombino104-store

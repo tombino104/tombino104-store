@@ -18,6 +18,7 @@ A community app store for umbrelOS.
 | Sellbird (Ollama) | Cold outreach that thinks with Ollama Cloud and talks to Hermes Agent (x86 only). [Guide, in Italian](https://github.com/tombino104/sellbird/blob/main/umbrel/GUIDA.md) |
 | openGym | Gym tracker: routines, sets, progress and a library of over 5,600 exercises. Sign-in with a password, since passkeys need https. |
 | Instatic | Self-hosted CMS with a visual canvas editor, for websites and data tables (x86 only) |
+| openNutrition | Food, supplement and body weight diary with barcode scanning, your own data, no ads |
 | OpenPost | Create, adapt, schedule and track social posts |
 
 To use it, open the umbrelOS App Store, choose the menu at the top right, **Community App Stores**, and add `https://github.com/tombino104/tombino104-store`.
