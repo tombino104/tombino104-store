@@ -22,3 +22,4 @@ tombino104-opengym|ghcr.io/duartesantos8/opengym-web|latest
 tombino104-instatic|ghcr.io/corebunch/instatic|gh-nov:CoreBunch/Instatic
 tombino104-opennutrition|ghcr.io/duartesantos8/opennutrition|gh-nov:DuarteSantos8/openNutrition
 tombino104-opennutrition|ghcr.io/duartesantos8/opennutrition-tools|gh-nov:DuarteSantos8/openNutrition
+tombino104-umami|ghcr.io/umami-software/umami|gh-nov:umami-software/umami

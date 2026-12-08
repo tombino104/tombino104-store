@@ -19,6 +19,7 @@ A community app store for umbrelOS.
 | openGym | Gym tracker: routines, sets, progress and a library of over 5,600 exercises. Sign-in with a password, since passkeys need https. |
 | Instatic | Self-hosted CMS with a visual canvas editor, for websites and data tables (x86 only) |
 | openNutrition | Food, supplement and body weight diary with barcode scanning, your own data, no ads |
+| Umami | Website analytics without cookies: visitors, pages and referrers, with no ads and no AI needed |
 | OpenPost | Create, adapt, schedule and track social posts |
 
 To use it, open the umbrelOS App Store, choose the menu at the top right, **Community App Stores**, and add `https://github.com/tombino104/tombino104-store`.

@@ -1,0 +1,36 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: tombino104-umami_app_1
+      APP_PORT: 3000
+
+  db:
+    image: postgres:17-alpine@sha256:f9cf3e1f0066f0eb0c48707d864f0ac5941e9ff454a072077d97a4d278d07d73
+    restart: on-failure
+    environment:
+      POSTGRES_DB: umami
+      POSTGRES_USER: umami
+      # Derived from this app's Umbrel secret, so it is stable and never has to be typed.
+      POSTGRES_PASSWORD: ${APP_SEED}
+    volumes:
+      - ${APP_DATA_DIR}/data/postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U umami -d umami"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  app:
+    image: ghcr.io/umami-software/umami:3.5.1@sha256:3a7d6bc4a873db874c0674fd38cddb2507d416dc7beccacd19e2d196d02222a0
+    restart: on-failure
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql://umami:${APP_SEED}@db:5432/umami
+      # Signs sessions and encrypts stored values. Derived from the Umbrel secret, so it stays the same.
+      APP_SECRET: ${APP_SEED}
+      # Umami sends anonymous usage numbers to its authors by default. Turned off here.
+      DISABLE_TELEMETRY: "1"

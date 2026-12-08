@@ -1,0 +1,29 @@
+manifestVersion: 1
+id: tombino104-umami
+category: productivity
+name: Umami
+version: "3.5.1"
+tagline: "Website analytics without cookies or tracking you"
+icon: https://raw.githubusercontent.com/tombino104/tombino104-store/main/tombino104-umami/icon.svg
+description: >-
+  Umami counts visits to your websites with a small script. It shows visitors, pages, referrers,
+  countries, devices and events, and it does not use cookies.
+
+  The first time you open it, sign in as admin with the password umami and change that password
+  straight away. Then add a website to get its tracking script. Umbrel's login sits in front of the
+  app, so only people with your Umbrel password can open the dashboard.
+
+  Umami needs no AI service and no API keys. Its database (PostgreSQL) runs in this app's folder.
+  Sites served over https cannot load a script from this plain network address, so those sites need
+  an https address for this app.
+developer: Umami Software
+website: https://umami.is
+dependencies: []
+repo: https://github.com/umami-software/umami
+support: https://github.com/umami-software/umami/issues
+port: 8488
+gallery: []
+path: ""
+releaseNotes: "Umami 3.5.1 from the upstream image, with telemetry turned off and PostgreSQL 17."
+submitter: tombino104
+submission: https://github.com/tombino104/tombino104-store
