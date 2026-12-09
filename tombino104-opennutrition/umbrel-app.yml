@@ -2,7 +2,7 @@ manifestVersion: 1
 id: tombino104-opennutrition
 category: productivity
 name: openNutrition
-version: "0.3.1"
+version: "0.3.2"
 tagline: "Food, supplements and body weight, without ads or tracking"
 icon: https://raw.githubusercontent.com/tombino104/tombino104-store/main/tombino104-opennutrition/icon.svg
 description: >-

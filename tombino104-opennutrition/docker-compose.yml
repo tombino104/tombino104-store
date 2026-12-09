@@ -24,7 +24,7 @@ services:
 
   # Runs once as root so the app user can write its uploads folder.
   init:
-    image: ghcr.io/duartesantos8/opennutrition:0.3.1@sha256:52a60ab74e086518d0d0c297695380a5d83b8cddcbb393fb4e99ce15c38b76ae
+    image: ghcr.io/duartesantos8/opennutrition:0.3.2@sha256:717fd807f37f3f7672cbc8138564cc81a7b9e30d33697f6aa5ec796a6202f2ab
     user: "0"
     restart: "no"
     entrypoint: ["sh", "-c", "mkdir -p /data/uploads && chown -R app:app /data"]
@@ -32,7 +32,7 @@ services:
       - ${APP_DATA_DIR}/data/uploads:/data/uploads
 
   app:
-    image: ghcr.io/duartesantos8/opennutrition:0.3.1@sha256:52a60ab74e086518d0d0c297695380a5d83b8cddcbb393fb4e99ce15c38b76ae
+    image: ghcr.io/duartesantos8/opennutrition:0.3.2@sha256:717fd807f37f3f7672cbc8138564cc81a7b9e30d33697f6aa5ec796a6202f2ab
     restart: on-failure
     depends_on:
       db:
@@ -56,7 +56,7 @@ services:
   # Loads the bundled foods and supplement labels once the app has migrated the database.
   # Safe to run again: the seed skips what is already there.
   seed:
-    image: ghcr.io/duartesantos8/opennutrition-tools:0.3.1@sha256:94e160fde77f42186846ef03b839140c854f3d5d963119645ca9eaef82598698
+    image: ghcr.io/duartesantos8/opennutrition-tools:0.3.2@sha256:767a3fc587023b7e72f3e8aca45a61386f5cc061909cb1df59bb9a5df1c714e4
     restart: "no"
     depends_on:
       app:
