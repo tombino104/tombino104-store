@@ -1,0 +1,15 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: tombino104-qdrant_app_1
+      APP_PORT: 6333
+
+  # Qdrant stores its vectors in this app's folder on your Umbrel. Its REST API and dashboard are
+  # served on port 6333. The gRPC port (6334) is not published here.
+  app:
+    image: qdrant/qdrant:v1.20.3@sha256:688a2aad51c5d5321b475f797ba54d706c712988b80a20d4a56bc70b321f3649
+    restart: on-failure
+    volumes:
+      - ${APP_DATA_DIR}/data/storage:/qdrant/storage

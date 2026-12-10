@@ -1,0 +1,30 @@
+manifestVersion: 1
+id: tombino104-qdrant
+category: productivity
+name: Qdrant
+version: "1.20.3"
+tagline: "A vector database for search and AI memory, on your own Umbrel"
+icon: https://raw.githubusercontent.com/tombino104/tombino104-store/main/tombino104-qdrant/icon.svg
+description: >-
+  Qdrant stores vectors, the numeric lists that AI models produce from text, images and other
+  content, and finds the closest matches quickly. Use it for semantic search, retrieval for chat
+  assistants, or recommendations. Each point can also carry a JSON payload, used to filter results.
+
+  Qdrant does not create the vectors itself. Another tool or model must produce them, and then send
+  them here. Qdrant needs no AI service and no API keys to run.
+
+  The data stays in this app's folder on your Umbrel. Umbrel's login sits in front of the app, so
+  only people with your Umbrel password can reach the dashboard and the API. Other apps on your
+  network cannot use the API unless they can sign in through Umbrel, so connect them to it on
+  purpose.
+developer: Qdrant
+website: https://qdrant.tech
+dependencies: []
+repo: https://github.com/qdrant/qdrant
+support: https://github.com/qdrant/qdrant/issues
+port: 8489
+gallery: []
+path: ""
+releaseNotes: "Qdrant 1.20.3 from the upstream Docker Hub image, pinned by digest."
+submitter: tombino104
+submission: https://github.com/tombino104/tombino104-store
