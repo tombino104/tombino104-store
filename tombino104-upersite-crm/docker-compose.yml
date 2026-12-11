@@ -1,7 +1,7 @@
 version: "3.7"
 
 x-crm-image: &crm-image
-  image: ghcr.io/tombino104/upersite-crm:2.6.1-stable@sha256:eab7c6e7538fffc8fa89decdcc83acddbad7cb9a2b527a05472b90172a88d288
+  image: ghcr.io/tombino104/upersite-crm:2.7.0-stable@sha256:c2dc2200a371c9312e83638e48f32ee32ab83397d5d885d6a37f764a247e4f60
 
 services:
   app_proxy:
