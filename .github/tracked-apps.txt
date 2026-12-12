@@ -24,3 +24,4 @@ tombino104-opennutrition|ghcr.io/duartesantos8/opennutrition|gh-nov:DuarteSantos
 tombino104-opennutrition|ghcr.io/duartesantos8/opennutrition-tools|gh-nov:DuarteSantos8/openNutrition
 tombino104-umami|ghcr.io/umami-software/umami|gh-nov:umami-software/umami
 tombino104-qdrant|qdrant/qdrant|gh:qdrant/qdrant
+tombino104-rackpeek|aptacode/rackpeek|latest

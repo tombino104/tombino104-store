@@ -1,0 +1,27 @@
+manifestVersion: 1
+id: tombino104-rackpeek
+category: files
+name: RackPeek
+version: "2.3.0"
+tagline: "Document your home lab: hardware, systems, services and connections"
+icon: https://raw.githubusercontent.com/tombino104/tombino104-store/main/tombino104-rackpeek/icon.svg
+description: >-
+  RackPeek is an inventory for a home lab or a small IT setup. It keeps track of your hardware,
+  systems, services and the connections between them, and you can manage it from a web page or from
+  the command line. It can also export the data, for example for Ansible.
+
+  There is no database and no telemetry. Everything lives in one readable YAML file in this app's
+  folder on your Umbrel, so it is easy to back up or edit by hand.
+
+  Umbrel's login sits in front of the app, so only people with your Umbrel password can open it.
+developer: Timmoth
+website: https://timmoth.github.io/RackPeek/
+dependencies: []
+repo: https://github.com/Timmoth/RackPeek
+support: https://github.com/Timmoth/RackPeek/issues
+port: 8490
+gallery: []
+path: ""
+releaseNotes: "RackPeek 2.3.0 from the upstream Docker Hub image, pinned by digest."
+submitter: tombino104
+submission: https://github.com/tombino104/tombino104-store

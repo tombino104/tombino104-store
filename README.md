@@ -21,6 +21,7 @@ A community app store for umbrelOS.
 | openNutrition | Food, supplement and body weight diary with barcode scanning, your own data, no ads |
 | Umami | Website analytics without cookies: visitors, pages and referrers, with no ads and no AI needed |
 | Qdrant | Vector database for semantic search and AI memory. Stores vectors you produce elsewhere; needs no AI service |
+| RackPeek | Inventory for your home lab: hardware, systems, services and connections, in one YAML file |
 | OpenPost | Create, adapt, schedule and track social posts |
 
 To use it, open the umbrelOS App Store, choose the menu at the top right, **Community App Stores**, and add `https://github.com/tombino104/tombino104-store`.
