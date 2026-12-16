@@ -7,7 +7,7 @@ services:
       APP_PORT: 3001
 
   web:
-    image: ghcr.io/every-app/open-seo:0.1.35@sha256:7333e0c993eb466ed3c9b2591a1ab9b282c5d379dc1f56fd472abb9987f9286d
+    image: ghcr.io/every-app/open-seo:0.1.36@sha256:74f178f63a218a2874530b5826d88ec66b4c3c4b503a56f6c67606b55bb683cd
     restart: on-failure
     stop_grace_period: 30s
     # Optional API keys (DATAFORSEO_API_KEY=..., OPENROUTER_API_KEY=...): see the app description.
