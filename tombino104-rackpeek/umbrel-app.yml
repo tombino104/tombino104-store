@@ -2,7 +2,7 @@ manifestVersion: 1
 id: tombino104-rackpeek
 category: files
 name: RackPeek
-version: "2.3.0"
+version: "2026.12.19"
 tagline: "Document your home lab: hardware, systems, services and connections"
 icon: https://raw.githubusercontent.com/tombino104/tombino104-store/main/tombino104-rackpeek/icon.svg
 description: >-

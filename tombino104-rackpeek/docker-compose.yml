@@ -9,7 +9,7 @@ services:
   # RackPeek keeps its inventory (config.yaml) in this app's folder on your Umbrel. The image runs
   # as user 1654, which cannot write into a folder Umbrel creates, so it runs as root here.
   app:
-    image: aptacode/rackpeek:latest@sha256:0c0939ccb5586fba29b88268922480dc0653f9ad066807d418691695aa19d9ec
+    image: aptacode/rackpeek:latest@sha256:644ac675ac45f2ddb2aae13f9aa9768f3a710ff6dd1bcd320816d20d784fc51b
     user: "0:0"
     restart: on-failure
     volumes:

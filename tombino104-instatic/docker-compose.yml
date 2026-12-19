@@ -8,7 +8,7 @@ services:
 
   # Runs once as root to create the data folders and hand them to the app user (1000).
   init:
-    image: ghcr.io/corebunch/instatic:0.0.24@sha256:14098771addc74635532e5a77a4e038ab4d5448ebf72c8dbbef8f03c12e6c3a6
+    image: ghcr.io/corebunch/instatic:1.0.0@sha256:417c4e1a9ade9681012f55252e3ae64c1466406e4caf978b38bb71fd226ae49f
     user: "0"
     restart: "no"
     entrypoint: ["sh", "-c", "mkdir -p /app/storage/data /app/storage/uploads && chown -R 1000:1000 /app/storage"]
@@ -16,7 +16,7 @@ services:
       - ${APP_DATA_DIR}/data:/app/storage
 
   app:
-    image: ghcr.io/corebunch/instatic:0.0.24@sha256:14098771addc74635532e5a77a4e038ab4d5448ebf72c8dbbef8f03c12e6c3a6
+    image: ghcr.io/corebunch/instatic:1.0.0@sha256:417c4e1a9ade9681012f55252e3ae64c1466406e4caf978b38bb71fd226ae49f
     user: "1000:1000"
     restart: on-failure
     depends_on:

@@ -2,7 +2,7 @@ manifestVersion: 1
 id: tombino104-instatic
 category: productivity
 name: Instatic
-version: "0.0.24"
+version: "1.0.0"
 tagline: "Build and publish websites on a visual canvas"
 icon: https://raw.githubusercontent.com/tombino104/tombino104-store/main/tombino104-instatic/icon.svg
 description: >-
