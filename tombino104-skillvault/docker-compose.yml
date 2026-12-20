@@ -9,7 +9,7 @@ services:
       PROXY_AUTH_ADD: "false"
 
   web:
-    image: ghcr.io/tombino104/skillvault:1.0.0@sha256:e61ce6877cc761b5b3d05bb6e7a30b17fc3a9190e2e8eddf93be327e94b49da8
+    image: ghcr.io/tombino104/skillvault:1.1.0@sha256:ad2ff58e2f3eff24291f4ec6349257b9d99355d87a3d9e4b44e0ad2cc09d359e
     user: "1000:1000"
     restart: on-failure
     stop_grace_period: 15s
@@ -18,6 +18,7 @@ services:
     cap_drop: [ALL]
     security_opt: ["no-new-privileges:true"]
     environment:
+      SKILLVAULT_USER: admin
       SKILLVAULT_PASSWORD: ${APP_PASSWORD}
       TZ: Europe/Rome
     volumes:
