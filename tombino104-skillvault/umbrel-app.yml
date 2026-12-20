@@ -1,0 +1,34 @@
+manifestVersion: 1
+id: tombino104-skillvault
+category: developer
+name: Skillvault
+version: "1.0.0"
+tagline: "Keep every version of your Hermes agent skills"
+icon: https://raw.githubusercontent.com/tombino104/tombino104-store/main/tombino104-skillvault/icon.svg
+description: >-
+  Skillvault is a versioned warehouse for Hermes Agent skills. Every edit makes a new
+  version and the old ones stay, so you can compare them and go back. Keep one set of
+  skills per agent, copy a skill from one agent to another, sort them with your own
+  categories, search them, and import or export SKILL.md files and zips. The interface
+  is in Italian.
+
+
+  It does not connect to Hermes yet: skills go in and out by import and export.
+
+
+  Sign in with the password that Umbrel shows for this app. It is a single small binary
+  with its data in one SQLite file, and it makes no calls to the outside.
+developer: tombino104
+website: https://github.com/tombino104/skillvault
+dependencies: []
+repo: https://github.com/tombino104/skillvault
+support: https://github.com/tombino104/skillvault/issues
+port: 8491
+gallery: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+deterministicPassword: true
+releaseNotes: "First release."
+submitter: tombino104
+submission: https://github.com/tombino104/tombino104-store

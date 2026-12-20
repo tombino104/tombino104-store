@@ -23,6 +23,7 @@ A community app store for umbrelOS.
 | Qdrant | Vector database for semantic search and AI memory. Stores vectors you produce elsewhere; needs no AI service |
 | RackPeek | Inventory for your home lab: hardware, systems, services and connections, in one YAML file |
 | OpenPost | Create, adapt, schedule and track social posts |
+| Skillvault | Versioned warehouse for Hermes Agent skills |
 
 To use it, open the umbrelOS App Store, choose the menu at the top right, **Community App Stores**, and add `https://github.com/tombino104/tombino104-store`.
 

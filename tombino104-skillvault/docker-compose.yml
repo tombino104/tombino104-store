@@ -1,0 +1,24 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: tombino104-skillvault_web_1
+      APP_PORT: 8080
+      # Skillvault has its own sign-in.
+      PROXY_AUTH_ADD: "false"
+
+  web:
+    image: ghcr.io/tombino104/skillvault:1.0.0@sha256:e61ce6877cc761b5b3d05bb6e7a30b17fc3a9190e2e8eddf93be327e94b49da8
+    user: "1000:1000"
+    restart: on-failure
+    stop_grace_period: 15s
+    read_only: true
+    tmpfs: ["/tmp"]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    environment:
+      SKILLVAULT_PASSWORD: ${APP_PASSWORD}
+      TZ: Europe/Rome
+    volumes:
+      - ${APP_DATA_DIR}/data:/data
