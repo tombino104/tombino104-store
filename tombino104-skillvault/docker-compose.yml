@@ -9,7 +9,7 @@ services:
       PROXY_AUTH_ADD: "false"
 
   web:
-    image: ghcr.io/tombino104/skillvault:1.7.0@sha256:18cdcc05a065fb4506e5c4770516170f0b4e631f6032d788d85a047e63494987
+    image: ghcr.io/tombino104/skillvault:1.8.0@sha256:ec193cfa7c3a7fe85371045650766d66df9cf47fa47ac2663fd997ad24bafaf0
     user: "1000:1000"
     restart: on-failure
     stop_grace_period: 15s
