@@ -2,7 +2,7 @@ manifestVersion: 1
 id: tombino104-skillvault
 category: developer
 name: Skillvault
-version: "1.6.0"
+version: "1.7.0"
 tagline: "Keep every version of your Hermes agent skills"
 icon: https://raw.githubusercontent.com/tombino104/tombino104-store/main/tombino104-skillvault/icon.svg
 description: >-
@@ -29,6 +29,6 @@ path: ""
 defaultUsername: "admin"
 defaultPassword: ""
 deterministicPassword: true
-releaseNotes: "Categories now group agents in a collapsible menu. Panels can be hidden, skills open full screen, and the column divider no longer covers checkboxes. Per-skill category labels are replaced by agent categories: back up the app before updating."
+releaseNotes: "New graph view of categories, agents and skills. Menu sections are easier to tell apart. If you are updating from before 1.6.0, back up the app first: agent categories replace per-skill labels."
 submitter: tombino104
 submission: https://github.com/tombino104/tombino104-store
