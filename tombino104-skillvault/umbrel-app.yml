@@ -2,7 +2,7 @@ manifestVersion: 1
 id: tombino104-skillvault
 category: developer
 name: Skillvault
-version: "1.5.0"
+version: "1.6.0"
 tagline: "Keep every version of your Hermes agent skills"
 icon: https://raw.githubusercontent.com/tombino104/tombino104-store/main/tombino104-skillvault/icon.svg
 description: >-
@@ -29,6 +29,6 @@ path: ""
 defaultUsername: "admin"
 defaultPassword: ""
 deterministicPassword: true
-releaseNotes: "The MCP server is now for configuration: an AI agent can write skills and manage agents, categories and versions. Older per-agent tokens are removed, create a new one in Account."
+releaseNotes: "Categories now group agents in a collapsible menu. Panels can be hidden, skills open full screen, and the column divider no longer covers checkboxes. Per-skill category labels are replaced by agent categories: back up the app before updating."
 submitter: tombino104
 submission: https://github.com/tombino104/tombino104-store
