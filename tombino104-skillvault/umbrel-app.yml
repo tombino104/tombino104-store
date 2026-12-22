@@ -2,7 +2,7 @@ manifestVersion: 1
 id: tombino104-skillvault
 category: developer
 name: Skillvault
-version: "1.8.0"
+version: "1.9.0"
 tagline: "Keep every version of your Hermes agent skills"
 icon: https://raw.githubusercontent.com/tombino104/tombino104-store/main/tombino104-skillvault/icon.svg
 description: >-
@@ -29,6 +29,6 @@ path: ""
 defaultUsername: "admin"
 defaultPassword: ""
 deterministicPassword: true
-releaseNotes: "Automatic backups with restore, splitting of packed skills, Hermes format checks, deeper search, a settings page, a draggable graph, drag to move agents, and tables in the preview. If you are updating from before 1.6.0, back up the app first."
+releaseNotes: "New interface: the version history of every skill is always in view, a single accent colour marks the active version, and lists, settings, graph and phone layout are easier to read. If you are updating from before 1.6.0, back up the app first."
 submitter: tombino104
 submission: https://github.com/tombino104/tombino104-store
