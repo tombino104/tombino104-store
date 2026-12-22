@@ -2,7 +2,7 @@ manifestVersion: 1
 id: tombino104-qdrant
 category: productivity
 name: Qdrant
-version: "1.20.4"
+version: "1.21.0"
 tagline: "A vector database for search and AI memory, on your own Umbrel"
 icon: https://raw.githubusercontent.com/tombino104/tombino104-store/main/tombino104-qdrant/icon.svg
 description: >-
