@@ -2,7 +2,7 @@ manifestVersion: 1
 id: tombino104-skillvault
 category: developer
 name: Skillvault
-version: "1.10.0"
+version: "1.11.0"
 tagline: "Keep every version of your Hermes agent skills"
 icon: https://raw.githubusercontent.com/tombino104/tombino104-store/main/tombino104-skillvault/icon.svg
 description: >-
@@ -13,7 +13,8 @@ description: >-
   is in Italian.
 
 
-  It does not connect to Hermes yet: skills go in and out by import and export.
+  Skillvault can also publish an agent's skills to Hermes, through a shared folder that
+  Hermes only reads. This is optional: the guide inside the app walks you through the setup.
 
 
   Sign in as admin with the password that Umbrel shows for this app. You can change the user name and the password inside the app; after that Umbrel keeps showing the first password. It is a single small binary
@@ -29,6 +30,6 @@ path: ""
 defaultUsername: "admin"
 defaultPassword: ""
 deterministicPassword: true
-releaseNotes: "You can now empty the trash, from the app or over MCP. A safety backup is saved first. If you are updating from before 1.6.0, back up the app first."
+releaseNotes: "You can now publish skills to Hermes, one agent at a time, through a shared folder. You see the differences first and can go back to the previous publication. It is off until you set it up: open the user menu and choose Guida a Hermes. If you are updating from before 1.6.0, back up the app first."
 submitter: tombino104
 submission: https://github.com/tombino104/tombino104-store
