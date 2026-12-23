@@ -2,7 +2,7 @@ manifestVersion: 1
 id: tombino104-skillvault
 category: developer
 name: Skillvault
-version: "1.11.0"
+version: "1.11.1"
 tagline: "Keep every version of your Hermes agent skills"
 icon: https://raw.githubusercontent.com/tombino104/tombino104-store/main/tombino104-skillvault/icon.svg
 description: >-
@@ -30,6 +30,6 @@ path: ""
 defaultUsername: "admin"
 defaultPassword: ""
 deterministicPassword: true
-releaseNotes: "You can now publish skills to Hermes, one agent at a time, through a shared folder. You see the differences first and can go back to the previous publication. It is off until you set it up: open the user menu and choose Guida a Hermes. If you are updating from before 1.6.0, back up the app first."
+releaseNotes: "Fixes the command that the Hermes guide tells you to run. The one shown by 1.11.0 dropped the Umbrel skills from the profile and stopped working when Hermes restarted. If you already ran it, run the new one from step 5 of the guide. If you are updating from before 1.6.0, back up the app first."
 submitter: tombino104
 submission: https://github.com/tombino104/tombino104-store
