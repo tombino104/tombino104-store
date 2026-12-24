@@ -25,7 +25,7 @@ services:
         /api/v1/webhooks/x/messaging
 
   web:
-    image: ghcr.io/getopenpost/openpost:v9.26.0@sha256:7dbf72012c92be02eade8755c12702ee88fe8005ac73dc6d7035d3337e5b890f
+    image: ghcr.io/getopenpost/openpost:v9.31.1@sha256:9a7892b61613cc1d2ef931f2e056b250f177be86191f72e5f5db7b1ff67020d8
     restart: on-failure
     init: true
     stop_grace_period: 30s
