@@ -2,7 +2,7 @@ manifestVersion: 1
 id: tombino104-umami
 category: productivity
 name: Umami
-version: "3.5.1"
+version: "3.6.0"
 tagline: "Website analytics without cookies or tracking you"
 icon: https://raw.githubusercontent.com/tombino104/tombino104-store/main/tombino104-umami/icon.svg
 description: >-
